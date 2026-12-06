@@ -39,7 +39,7 @@ jobs:
     # relying on a pre-committed gradle-wrapper.jar (which this repo doesn't have yet).
     # This also generates/refreshes the wrapper files to match gradle-wrapper.properties.
     - name: Setup Gradle
-      uses: gradle/actions/setup-gradle@v4
+      uses: gradle/actions/setup-gradle@v6
       with:
         gradle-version: 8.1.1
 
