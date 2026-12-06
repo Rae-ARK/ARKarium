@@ -120,7 +120,7 @@ jobs:
     # the whole app/schemas directory (not just new files) so a run always carries the
     # full, current set, even one where nothing changed this time.
     - name: Upload schema artifact
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v7
       with:
         name: room-schema-${{ github.sha }}
         path: app/schemas
