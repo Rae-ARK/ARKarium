@@ -227,7 +227,7 @@ dependencies {
 
     // Instrumented (device/emulator) tests - src/androidTest. Only the Room migration
     // test lives there today; it needs a real SQLite, which the JVM tests above don't have.
-    androidTestImplementation("androidx.room:room-testing:2.6.1")
+    androidTestImplementation("androidx.room:room-testing:2.8.5")
     androidTestImplementation("androidx.test.ext:junit:1.1.5")
     androidTestImplementation("androidx.test:runner:1.5.2")
 }
