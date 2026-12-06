@@ -16,7 +16,7 @@ plugins {
     // KSP replaces kapt for Room. The leading Kotlin version must match the Kotlin plugin
     // above (2.0.21); bump the two together.
     id("com.google.devtools.ksp") version "2.0.21-1.0.27" apply false
-    id("com.android.application") version "8.1.1" apply false
+    id("com.android.application") version "9.5.3" apply false
 }
 
 buildscript {
