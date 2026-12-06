@@ -105,7 +105,7 @@ jobs:
         echo "version_name=$VERSION_NAME" >> "$GITHUB_OUTPUT"
 
     - name: Create GitHub Release
-      uses: softprops/action-gh-release@v2
+      uses: softprops/action-gh-release@v3
       with:
         tag_name: v${{ steps.app_version.outputs.version_name }}
         name: ARKarium v${{ steps.app_version.outputs.version_name }}
