@@ -183,7 +183,7 @@ dependencies {
 
     // Coil for images. coil-compose (not the bare coil artifact) is needed for
     // AsyncImage, used to render remote cover thumbnails in the metadata match picker.
-    implementation("io.coil-kt:coil-compose:2.4.0")
+    implementation("io.coil-kt:coil-compose:2.7.0")
 
     // Navigation
     // D4 step 3 (final step of the staged bump): 2.7.5 -> 2.8.3, the stable line that
