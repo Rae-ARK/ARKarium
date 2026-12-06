@@ -57,7 +57,7 @@ jobs:
 
     steps:
     - name: Check out the branch
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
       with:
         fetch-depth: 0
         # A PR run checks out a merge commit; push/manual runs check out the branch
