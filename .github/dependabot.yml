@@ -1,0 +1,23 @@
+version: 2
+updates:
+  # Same shape as arkster's (this is a fork of it): root
+  # build.gradle.kts/settings.gradle.kts plus app/'s own dependencies.
+  - package-ecosystem: "gradle"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    commit-message:
+      prefix: "deps"
+
+  # Actions across build.yml, release.yml and room-shema.yml:
+  # checkout, setup-java, setup-gradle, upload-artifact, plus two
+  # third-party ones this fork added on top of arkster's set --
+  # dorny/test-reporter (build.yml) and softprops/action-gh-release
+  # (release.yml, the one that actually cuts the GitHub Release and
+  # attaches the APK other repos' Obtainium badges point at).
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    commit-message:
+      prefix: "ci"
