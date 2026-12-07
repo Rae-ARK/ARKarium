@@ -89,7 +89,7 @@ jobs:
     # results are still visible via test-output.log and build/test-results/ in the
     # failure-only log upload below.
     - name: Publish Test Report
-      uses: dorny/test-reporter@v1
+      uses: dorny/test-reporter@v2
       if: always() && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
       with:
         name: Unit Test Results
