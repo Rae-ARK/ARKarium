@@ -189,7 +189,7 @@ dependencies {
     // D4 step 3 (final step of the staged bump): 2.7.5 -> 2.8.3, the stable line that
     // carries predictive back support (needs 2.8.0-alpha06+) - paired with the manifest
     // flag in AndroidManifest.xml. See animation-and-polish.md F17 and performance.md F12.
-    implementation("androidx.navigation:navigation-compose:2.8.3")
+    implementation("androidx.navigation:navigation-compose:2.10.2")
 
     // DataStore
     implementation("androidx.datastore:datastore-preferences:1.0.0")
